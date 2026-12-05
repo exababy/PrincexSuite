@@ -1,9 +1,8 @@
 title: PrinceX Suite
 tagline: Sosyal medya yönetim paneli
 description: >-
-  Instagram, Facebook, X, TikTok ve YouTube için yapay zekâ destekli içerik ve yayın yönetimi.
-  Video yükleyin, metinleri yapay zekâ yazsın, beş platformda tek seferde yayınlayın veya en iyi saate planlayın.
-  Windows ve Android; bütün veriler kendi cihazınızda.
+  Aynı videoyu Instagram, Facebook, X, TikTok ve YouTube'a tek seferde gönderin. Metinleri yapay zekâ önerir,
+  siz düzeltip yayınlarsınız. Windows ve Android'de, verileriniz kendi cihazınızda.
 lang: tr_TR
 image: /assets/img/paylasim.jpg
 markdown: kramdown
@@ -22,7 +21,7 @@ iletisim_metin: "Lisans talebi"
 surum: "1.1.2"
 
 nav:
-  - { baslik: "Özellikler", url: "/#ozellikler" }
+  - { baslik: "Neden yaptık", url: "/#ozellikler" }
   - { baslik: "Menüler", url: "/#menuler" }
   - { baslik: "Kurulum", url: "/kurulum/" }
   - { baslik: "Platformlar", url: "/platformlar/" }

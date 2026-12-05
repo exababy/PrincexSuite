@@ -2,150 +2,144 @@
 layout: default
 title: Sık sorulan sorular
 ust: Destek
-ozet: PrinceX Suite hakkında en çok sorulan sorular.
+ozet: Bize en çok sorulanlar. Cevabını bulamadığınız bir şey olursa yazın.
 permalink: /sss/
 ---
 
 ## Genel
 
 <details markdown="1">
-<summary>PrinceX Suite nedir?</summary>
+<summary>PrinceX Suite tam olarak ne yapıyor?</summary>
 
-Instagram, Facebook, X, TikTok ve YouTube için içerik hazırlama, yayınlama, planlama ve ölçme panelidir. Videonuzu yüklersiniz; yapay zekâ başlık, açıklama, hashtag ve platforma özel metinleri hazırlar. Beş platforma tek seferde yayınlar, sonuçları analitik ekranında izlersiniz.
+Videonuzu alıyor, ne anlattığını anlamaya çalışıyor ve her platform için ayrı bir başlık, açıklama ve hashtag listesi öneriyor. Siz düzelttikten sonra Instagram, Facebook, X, TikTok ve YouTube'a aynı anda gönderiyor ya da sizin seçtiğiniz saatte gönderiyor. Sonrasında kaç kişinin izlediğini, hangi saatin daha iyi gittiğini gösteriyor.
 </details>
 
 <details markdown="1">
-<summary>Bir bulut hizmeti mi?</summary>
+<summary>İnternet sitesi mi, program mı?</summary>
 
-Hayır. PrinceX Suite kendi bilgisayarınızda (Windows) veya telefonunuzda (Android) çalışır. Veritabanı, videolar ve erişim belirteçleri cihazınızda saklanır. Uygulama yalnızca bağladığınız platformlara, seçtiğiniz yapay zekâ sağlayıcısına ve lisans doğrulamasına bağlanır.
+Program. Windows'ta bilgisayarınızda, Android'de telefonunuzda çalışıyor. Bize ait bir sunucuya giriş yapmıyorsunuz, verileriniz de bize gelmiyor. Panel tarayıcı penceresinde açıldığı için web sitesi gibi görünüyor ama arkasında kendi bilgisayarınız var.
 </details>
 
 <details markdown="1">
-<summary>Hangi platformlar destekleniyor?</summary>
+<summary>Planladığım yayın, bilgisayar kapalıyken çıkar mı?</summary>
 
-Instagram (Reels, fotoğraf, kaydırmalı gönderi, hikâye), Facebook Sayfaları (Reels, video, hikâye), X (video gönderi), TikTok (video) ve YouTube (video, Shorts). Ayrıca Google Drive'dan video alma ve Drive'a yedekleme desteklenir.
+Hayır. Yayını sizin cihazınızdaki program gönderiyor, o saatte programın açık olması gerekiyor. Windows'ta pencereyi kapatmanız sorun değil, program tepside çalışmaya devam ediyor. Bilgisayarın kendisi kapalı ya da uykudaysa yayın, bilgisayar açıldığında çıkıyor.
 </details>
 
 <details markdown="1">
-<summary>Windows ve Android sürümleri arasında fark var mı?</summary>
+<summary>Windows ve Android sürümü birbirine bağlı mı?</summary>
 
-İkisi de aynı paneli ve aynı menüleri sunar. Windows sürümü sistem tepsisinde çalışır ve aynı ağdaki diğer cihazlar panele tarayıcıdan ulaşabilir. Android sürümü telefonda kendi başına çalışır. İki sürüm birbirine bağlı değildir; verileri ayrı tutulur.
-</details>
-
-<details markdown="1">
-<summary>Planlı yayınlar için uygulamanın açık kalması gerekir mi?</summary>
-
-Evet. Yayınları cihazınızdaki uygulama gönderir; planlanan saatte uygulamanın çalışıyor olması gerekir. Windows'ta pencereyi kapatmak uygulamayı kapatmaz, tepside çalışmaya devam eder. Android'de uygulama kalıcı bir bildirimle arka planda açık kalır.
+Değil. İkisi aynı paneli sunuyor ama ayrı çalışıyor, verileri de ayrı. Bilgisayarınızdaki panele telefondan ulaşmak istiyorsanız Android uygulamasına gerek yok, aynı ağdayken telefonun tarayıcısından bilgisayarın adresine girebilirsiniz.
 </details>
 
 ## Yapay zekâ
 
 <details markdown="1">
-<summary>Hangi yapay zekâ sağlayıcılarını kullanabilirim?</summary>
+<summary>Hangi yapay zekâyı kullanıyor?</summary>
 
-OpenAI, Anthropic, Google Gemini, xAI, DeepSeek, Mistral, Groq, OpenRouter, Ollama ve OpenAI uyumlu her uç nokta. Metin ve video analizi, kapak görseli ve konuşma dökümü için ayrı sağlayıcı seçebilirsiniz.
+Siz hangisini seçerseniz. OpenAI, Anthropic, Google Gemini, xAI, DeepSeek, Mistral, Groq, OpenRouter ve Ollama hazır geliyor. OpenAI ile uyumlu başka bir servisiniz varsa onu da ekleyebilirsiniz. Metin yazmak, kapak çizmek ve konuşmayı yazıya dökmek için ayrı servisler seçmek de mümkün.
 </details>
 
 <details markdown="1">
-<summary>Yapay zekâ ücreti lisansa dahil mi?</summary>
+<summary>Yapay zekâ ücretini kim ödüyor?</summary>
 
-Hayır. Yapay zekâ işlemleri kendi API anahtarınızla, seçtiğiniz sağlayıcının fiyatlandırmasıyla yapılır. Ollama ile kendi bilgisayarınızda ücretsiz ve yerel çalışabilirsiniz.
+Siz, kendi API anahtarınızla. Lisansa dahil değil. Çoğu servis kullandıkça ücret alıyor; bir videonun maliyeti seçtiğiniz modele ve videonun uzunluğuna göre değişiyor. Servislerin fiyat sayfasından kontrol edebilirsiniz. Hiç ücret ödemek istemiyorsanız Ollama ile kendi bilgisayarınızda çalışan ücretsiz bir model kullanabilirsiniz, ama hızlı bir bilgisayar gerekiyor.
 </details>
 
 <details markdown="1">
-<summary>Video nasıl analiz ediliyor?</summary>
+<summary>Yazdığı metinleri olduğu gibi mi paylaşıyor?</summary>
 
-Videodan belirli aralıklarla kareler alınır ve konuşma dökümü çıkarılır. Görsel girdi destekleyen bir model kareleri ve dökümü birlikte değerlendirir; notunuzu, dil ve üslup tercihinizi ve marka sesinizi dikkate alarak metinleri yazar.
+Hayır, siz onaylamadan hiçbir şey paylaşılmıyor. Yapay zekâ bir taslak hazırlıyor, siz okuyup değiştiriyorsunuz. Beğenmediğiniz bir alanı tek tıkla yeniden yazdırabilir ya da "daha kısa olsun, fiyatı vurgula" gibi bir yönlendirme verebilirsiniz.
 </details>
 
-## Hesaplar ve izinler
+## Hesaplar
 
 <details markdown="1">
-<summary>Neden her platform için kendi geliştirici uygulamamı oluşturuyorum?</summary>
+<summary>Her platform için neden ayrı uygulama açmam gerekiyor?</summary>
 
-Bağlantılar doğrudan sizin uygulamanız üzerinden kurulur; erişim belirteçleri başka bir sunucudan geçmez. Platform kotaları, izinleri ve ücretleri de sizin hesabınıza aittir. Kurulum adımları [Platform bağlantıları]({{ '/platformlar/' | relative_url }}) sayfasındadır.
+Çünkü bağlantı sizin uygulamanız üzerinden kuruluyor. Böylece hesaplarınızın erişim anahtarları başka kimsenin sunucusundan geçmiyor, platformların koyduğu kotalar da sadece sizi ilgilendiriyor. İlk kurulum biraz zaman alıyor, adımları [Platform bağlantıları]({{ '/platformlar/' | relative_url }}) sayfasına yazdık.
 </details>
 
 <details markdown="1">
 <summary>Kişisel Instagram hesabımı bağlayabilir miyim?</summary>
 
-Hayır. Instagram'ın API'si yalnızca bir Facebook Sayfasına bağlı işletme ve içerik üretici hesaplarında çalışır. Instagram uygulamasından hesabınızı ücretsiz olarak profesyonel hesaba geçirebilirsiniz.
+Instagram buna izin vermiyor. Hesabın işletme ya da içerik üretici hesabı olması ve bir Facebook Sayfasına bağlı olması gerekiyor. Instagram uygulamasının ayarlarından hesabınızı birkaç dakikada ve ücretsiz olarak profesyonel hesaba çevirebilirsiniz.
 </details>
 
 <details markdown="1">
-<summary>Birden fazla müşterinin hesabını yönetebilir miyim?</summary>
+<summary>Ajansım var, müşterilerin hesaplarını ayrı ayrı yönetebilir miyim?</summary>
 
-Evet. Bütün hesapları bağlayıp **Kullanıcılar** menüsünden her editöre yalnızca ilgilendiği müşterinin hesaplarını atayabilirsiniz. Kısıtlı bir editör diğer hesapları ve onlara ait içerikleri görmez.
+Evet, zaten bunun için yaptık. Bütün hesapları bağlayıp Kullanıcılar bölümünde her editöre yalnızca ilgilendiği müşterinin hesaplarını verebilirsiniz. O editör diğer müşterilerin gönderilerini, takvimini ve rakamlarını görmüyor.
 </details>
 
 <details markdown="1">
-<summary>Onay akışı nasıl çalışır?</summary>
+<summary>Editörlerin gönderileri benden geçmeden yayınlanmasın istiyorum.</summary>
 
-**Ayarlar → Genel → Editör yayınlarında onay zorunlu** açıkken editörlerin yayınları "Onay bekliyor" durumuna düşer. Yönetici **Yayın kuyruğu** menüsünden onaylar veya notla reddeder. Yöneticilerin yayınları doğrudan kuyruğa girer.
+Ayarlar > Genel'de "Editör yayınlarında onay zorunlu" seçeneğini açın. Editörün gönderdiği her şey Yayın kuyruğunda onayınızı bekler. Onaylarsanız planlanan saatte çıkar, reddederseniz notunuzla birlikte editöre geri döner.
 </details>
 
 ## Lisans
 
 <details markdown="1">
-<summary>Lisans nasıl çalışır?</summary>
+<summary>Lisans nasıl çalışıyor?</summary>
 
-Her kurulum geçerli bir lisans anahtarı ve kayıtlı bir cihaz gerektirir. İlk açılışta anahtarı girersiniz; ekranda görünen kayıt kodunu satıcınıza iletirsiniz. Kayıt tamamlanınca panel açılır. Ayrıntılar [Kurulum]({{ '/kurulum/#lisans-ve-cihaz-kaydi' | relative_url }}) sayfasında.
+Size bir lisans anahtarı veriyoruz. Programı açınca anahtarı giriyorsunuz, ekranda cihazınıza ait bir kayıt kodu çıkıyor. O kodu bize gönderiyorsunuz, biz cihazı kaydediyoruz ve program açılıyor. Adımlar [Kurulum]({{ '/kurulum/#lisans-ve-cihaz-kaydi' | relative_url }}) sayfasında.
 </details>
 
 <details markdown="1">
-<summary>Bilgisayarımı değiştirirsem ne olur?</summary>
+<summary>Bilgisayarımı değiştirirsem lisansım gider mi?</summary>
 
-Yeni bilgisayar ayrı bir cihaz sayılır. Uygulamayı ve `PrinceXSuite` veri klasörünü yeni bilgisayara kopyalayın, ekranda görünen yeni kayıt kodunu satıcınıza iletin.
+Gitmez. Programı ve yanındaki `PrinceXSuite` klasörünü yeni bilgisayara kopyalayın. Yeni bilgisayarda çıkan kayıt kodunu bize gönderin, eskisinin yerine onu kaydedelim.
 </details>
 
 <details markdown="1">
-<summary>İnternet olmadan çalışır mı?</summary>
+<summary>İnternet kesilirse program çalışmaya devam eder mi?</summary>
 
-Lisans kaydı düzenli olarak denetlenir. İnternet yokken son başarılı doğrulama 7 gün geçerlidir. Yayınlama ve yapay zekâ işlemleri (Ollama hariç) zaten internet bağlantısı gerektirir.
+Lisans tarafında evet, son başarılı kontrolden sonra 7 gün daha açılıyor. Ama paylaşım yapmak ve yapay zekâyı kullanmak zaten internet istiyor (yerel Ollama modeli hariç), o yüzden internetsiz yapabileceğiniz şey içerik hazırlamakla sınırlı.
 </details>
 
 <details markdown="1">
-<summary>Kaç kullanıcı ekleyebilirim?</summary>
+<summary>Kaç kişi kullanabilir?</summary>
 
-Kullanıcı sayısı lisansınızda belirtilir ve **Ayarlar → Lisans** bölümünde görünür.
+Lisansınızda kaç kullanıcı yazıyorsa o kadar. Ayarlar > Lisans'ta görebilirsiniz. Daha fazlasına ihtiyacınız olursa bize yazın.
 </details>
 
 ## Veri ve güvenlik
 
 <details markdown="1">
-<summary>Verilerimi nasıl yedeklerim?</summary>
+<summary>Yedeği nasıl alırım?</summary>
 
-Uygulamayı tepsiden kapatın ve exe'nin yanındaki `PrinceXSuite` klasörünün tamamını kopyalayın. `keys` klasörü mutlaka yedeğe dahil olmalıdır.
+Programı tepsiden kapatıp exe'nin yanındaki `PrinceXSuite` klasörünü bir yere kopyalayın, o kadar. İçindeki `keys` klasörünü atlamayın, o olmadan hesap bağlantılarınız okunamıyor.
 </details>
 
 <details markdown="1">
 <summary>API anahtarlarım güvende mi?</summary>
 
-API anahtarları ve erişim belirteçleri veritabanında şifreli saklanır. Şifreleme anahtarı aynı veri klasöründedir; bu nedenle `PrinceXSuite` klasörünü kimseyle paylaşmayın ve bilgisayar hesabınızı koruyun.
+Veritabanında şifreli duruyorlar. Ancak şifreyi çözen anahtar da aynı klasörde, yani bilgisayarınıza erişebilen biri bu klasörü kopyalayabilir. Bilgisayarınızın şifresini koruyun ve `PrinceXSuite` klasörünü kimseyle paylaşmayın.
 </details>
 
 <details markdown="1">
-<summary>Vekil sunucu (proxy) kullanabilir miyim?</summary>
+<summary>Şirket ağımız vekil sunucu kullanıyor, sorun olur mu?</summary>
 
-Evet. **Ayarlar → Ağ ve veri** bölümünden HTTP, HTTPS, SOCKS4 veya SOCKS5 vekil tanımlanabilir. Platformlara, yapay zekâ sağlayıcılarına ve Google Drive'a giden istekler vekilden geçer.
+Olmaz. Ayarlar > Ağ ve veri'den vekil sunucuyu tanımlayın (HTTP, HTTPS, SOCKS4 veya SOCKS5). Platformlara ve yapay zekâ servislerine giden bütün istekler oradan geçer, programı yeniden başlatmanız gerekmez.
 </details>
 
 ## Instagram
 
 <details markdown="1">
-<summary>Instagram mesajlarına panelden yanıt verebilir miyim?</summary>
+<summary>Instagram mesajlarına panelden cevap verebilir miyim?</summary>
 
-Evet. Meta uygulamanızda `instagram_manage_messages` ve `pages_manage_metadata` izinleri ekli olmalı, panelde "Instagram mesajları" anahtarı açık olmalı ve Instagram uygulamasında "Mesajlara erişime izin ver" seçeneği açık olmalıdır. Instagram yalnızca size son 24 saat içinde yazmış kişilere yanıt verilmesine izin verir.
+Evet. Meta uygulamanızda `instagram_manage_messages` ve `pages_manage_metadata` izinlerinin ekli olması, panelde "Instagram mesajları" anahtarının açık olması ve Instagram uygulamasında "Mesajlara erişime izin ver" ayarının açık olması gerekiyor. Bir sınır var: Instagram sadece size son 24 saat içinde yazmış kişilere cevap vermenize izin veriyor.
 </details>
 
 <details markdown="1">
-<summary>Instagram'a fotoğraf paylaşabilir miyim?</summary>
+<summary>Fotoğraf da paylaşabiliyor muyum, yoksa sadece video mu?</summary>
 
-Evet. **Instagram → Fotoğraf paylaş** ile tek fotoğraf, 2–10 fotoğraflı kaydırmalı gönderi veya hikâye fotoğrafı paylaşabilirsiniz. Fotoğraflar anında yayınlanır; planlama video içerikler içindir.
+Instagram'a fotoğraf, en fazla 10 fotoğraflık kaydırmalı gönderi ve hikâye fotoğrafı paylaşabiliyorsunuz. Bunlar Instagram bölümündeki Fotoğraf paylaş düğmesinden anında gidiyor. Planlama şimdilik sadece videolar için var.
 </details>
 
 <details markdown="1">
-<summary>Paylaşıma müzik ekleyebilir miyim?</summary>
+<summary>Reels'e müzik ekleyebilir miyim?</summary>
 
-Instagram'ın API'si müzik kitaplığına erişime izin vermez. Reels için ses adı belirleyebilirsiniz; müziği videonun kendisine ekleyin.
+Instagram müzik kütüphanesini API'ye açmıyor. Reels için bir ses adı yazabiliyorsunuz ama müziği videonun içine önceden koymanız gerekiyor.
 </details>

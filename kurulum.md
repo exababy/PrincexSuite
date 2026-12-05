@@ -2,11 +2,11 @@
 layout: default
 title: Kurulum
 ust: Başlangıç
-ozet: PrinceX Suite'i Windows'a ve Android'e kurma, lisansı etkinleştirme ve ilk ayarlar.
+ozet: Windows'ta ve Android'de ilk açılıştan ilk gönderiye kadar yapmanız gerekenler.
 permalink: /kurulum/
 ---
 
-## İçindekiler {#icindekiler}
+## Bu sayfada {#icindekiler}
 
 1. [Windows](#windows)
 2. [Android](#android)
@@ -18,110 +18,105 @@ permalink: /kurulum/
 
 ## Windows {#windows}
 
-**Gereksinimler**
+Windows 10 ya da 11'in 64 bit sürümü yeterli. .NET veya başka bir şey kurmanız gerekmiyor, her şey exe'nin içinde.
 
-- Windows 10 veya Windows 11, 64 bit.
-- Video bilgisi, kare alma ve konuşma dökümü için [ffmpeg ve ffprobe](https://ffmpeg.org/download.html). `ffmpeg.exe` ve `ffprobe.exe` dosyalarını `PrinceXSuite.exe` ile aynı klasöre koyun ya da `PATH`'e ekleyin.
-- Başka bir çalışma zamanı veya kurulum gerekmez.
+Tek ek ihtiyaç ffmpeg. Program videonun süresini okumak, kapak için kare almak ve konuşmayı yazıya dökmek için onu kullanıyor. [ffmpeg.org](https://ffmpeg.org/download.html) adresinden indirdiğiniz paketteki `ffmpeg.exe` ve `ffprobe.exe` dosyalarını `PrinceXSuite.exe` ile aynı klasöre koymanız yeterli.
 
-**Kurulum**
+1. `PrinceXSuite.exe` dosyasını kendinize bir klasöre kopyalayın, örneğin `C:\PrinceXSuite`. `Program Files` gibi yazma izni istenen bir yer seçmeyin.
+2. Çift tıklayın. Siyah bir komut penceresi açılmaz; saatin yanına simge yerleşir ve panel açılır.
+3. Varsayılan tarayıcınız Chrome, Edge ya da Brave ise panel adres çubuğu olmayan ayrı bir pencerede açılır. Başka bir tarayıcı kullanıyorsanız yeni sekmede açılır.
 
-1. `PrinceXSuite.exe` dosyasını istediğiniz klasöre kopyalayın (ör. `C:\PrinceXSuite`). Yazma izni olmayan `Program Files` gibi klasörleri seçmeyin.
-2. Dosyayı çalıştırın. Komut penceresi açılmaz; uygulama sistem tepsisine (saatin yanına) yerleşir ve paneli açar.
-3. Varsayılan tarayıcınız Chrome, Edge veya Brave gibi Chromium tabanlıysa panel adres çubuğu olmayan bir uygulama penceresinde, değilse yeni sekmede açılır.
-4. İlk açılışta exe'nin yanında `PrinceXSuite` adlı veri klasörü oluşur.
+İlk çalıştırmada exe'nin yanında `PrinceXSuite` adlı bir klasör belirir. Bütün verileriniz orada duracak, ona dokunmayın.
 
-**Çalışma biçimi**
+Pencereyi kapattığınızda program kapanmaz, tepside çalışmaya devam eder. Planladığınız yayınlar böylece kaçmaz. Tekrar açmak için tepsideki simgeye tıklamanız yeterli. Tamamen kapatmak istediğinizde simgeye sağ tıklayıp Çıkış'ı seçin.
 
-- Pencereyi kapatmak uygulamayı kapatmaz; planlı yayınlar arka planda sürer. Paneli yeniden açmak için tepsi simgesine tıklayın.
-- Tamamen kapatmak için tepsi simgesine sağ tıklayıp **Çıkış**'ı seçin.
-- Windows ile birlikte arka planda başlatmak için kısayolun hedefine `--arka-plan` ekleyip kısayolu Başlangıç klasörüne koyun.
-- Uygulama tek örnek olarak çalışır; ikinci kez açıldığında mevcut pencere öne gelir.
-- Planlı yayınların çıkması için uygulamanın o saatte açık olması gerekir.
+Bilgisayar açıldığında program da kendiliğinden başlasın istiyorsanız bir kısayol oluşturun, hedefin sonuna `--arka-plan` ekleyin ve kısayolu Başlangıç klasörüne koyun. Bu şekilde başladığında pencere açmadan sadece tepsiye yerleşir.
 
 <div class="note" markdown="1">
-İlk açılışta Windows Güvenlik Duvarı erişim izni sorabilir. Yalnızca güvendiğiniz (özel) ağlar için izin verin.
+İlk açılışta Windows Güvenlik Duvarı izin isteyebilir. Ev veya ofis ağınız için izin verin, kafe gibi ortak ağlar için vermeyin.
 </div>
 
 ## Android {#android}
 
-**Gereksinimler:** Android 8.0 veya üzeri, arm64 ya da x86_64 işlemci, en az 300 MB boş alan.
+Android 8.0 ya da üstü bir telefon ve en az 300 MB boş yer gerekiyor.
 
-1. APK dosyasını telefona indirin veya kopyalayın ve açın.
-2. Telefon "bilinmeyen kaynaklardan yükleme" izni ister; dosyayı açtığınız uygulama (Dosyalar, Chrome vb.) için izin verin.
-3. Kurulum bitince **PrinceX Suite**'i açın. Panel birkaç saniye içinde hazır olur.
+1. APK dosyasını telefona indirin ve açın.
+2. Telefon "bilinmeyen kaynaklardan yükleme" izni isteyecek. Dosyayı hangi uygulamayla açtıysanız (Dosyalar, Chrome) ona izin verin.
+3. Yükleme bitince PrinceX Suite'i açın. Panelin hazırlanması birkaç saniye sürüyor.
 
-**Çalışma biçimi**
+Android sürümü telefonda tek başına çalışıyor, bilgisayara bağlanmanız gerekmiyor. Planlanan yayınlar çıkabilsin diye bildirim çubuğunda küçük bir bildirim duruyor. Programı tamamen kapatmak isterseniz o bildirimdeki Kapat'a dokunun.
 
-- Android sürümü kendi başına çalışır; bilgisayara bağlanmaz. Panelin sunucusu telefonun içinde çalışır ve bütün veriler uygulamanın özel alanında durur.
-- Planlı yayınların çıkabilmesi için uygulama kalıcı bir bildirimle arka planda açık kalır. Tamamen kapatmak için bildirimdeki **Kapat**'a dokunun.
-- Hesap bağlama telefonun tarayıcısında açılır ve tamamlanınca uygulamaya geri döner.
-- Video bilgisi, kare alma ve ses ayırma için ffmpeg gerekmez; Android'in kendi medya araçları kullanılır.
+Bilmenizde fayda olan birkaç şey:
 
-**Android'e özgü notlar**
-
-- Telefon uzun süre ekranı kapalı ve hareketsiz kalırsa Android arka plan işlerini erteleyebilir; planlı bir yayın birkaç dakika gecikebilir. **Ayarlar → Uygulamalar → PrinceX Suite → Pil** bölümünden "Kısıtlama yok" seçmek bunu azaltır.
-- Telefon yeniden başlatıldıktan sonra uygulamayı bir kez açın; kendiliğinden başlamaz.
-- Yüklenen videolar uygulamanın alanına kopyalanır; büyük videolar depolama alanını iki kat kullanır.
-- Yönlendirme adresi olarak yalnızca HTTPS kabul eden platformlar (ör. TikTok) telefonda bağlanamaz; bu platformları Windows sürümünden bağlayın.
-- Güncellemeler mevcut sürümün üzerine kurulur; veriler ve lisans korunur.
+- Telefon uzun süre kilitli ve hareketsiz kalırsa Android arka plandaki işleri biraz geciktirebiliyor. Planlı bir yayın birkaç dakika geç çıkabilir. Bunu azaltmak için Ayarlar > Uygulamalar > PrinceX Suite > Pil yolundan "Kısıtlama yok" seçin.
+- Telefonu yeniden başlattıktan sonra uygulamayı bir kez açmanız gerekiyor, kendiliğinden başlamıyor.
+- Hesap bağlarken telefonun tarayıcısı açılıyor, iş bitince uygulamaya geri dönüyorsunuz. TikTok gibi yalnızca HTTPS adres kabul eden platformları telefondan bağlayamıyorsunuz; onları Windows sürümünden bağlayın.
+- Yüklediğiniz videolar uygulamanın kendi alanına kopyalanıyor. Büyük videolar telefonda iki kat yer kaplayabilir.
 
 ## Lisans ve cihaz kaydı {#lisans-ve-cihaz-kaydi}
 
-PrinceX Suite'in açılması için iki koşul birlikte aranır: **geçerli bir lisans anahtarı** ve **kayıtlı bir cihaz**.
+Program ilk açıldığında lisans anahtarınızı soruyor. Anahtarı yapıştırıp Etkinleştir'e basıyorsunuz.
 
-1. İlk açılışta lisans anahtarınızı girin ve **Etkinleştir**'e basın.
-2. Cihaz henüz kayıtlı değilse "Bu cihaz kayıtlı değil" ekranı açılır. Ekranda **HWID** (cihaz kimliği) ve **kayıt kodu** görünür; ikisi de **Kopyala** ile alınabilir.
-3. Kayıt kodunu satıcınıza iletin.
-4. Satıcı kaydı tamamladığını bildirdiğinde **Tekrar denetle**'ye basın. Kaydın etkinleşmesi birkaç dakika sürebilir.
-5. Ardından ilk yönetici hesabını oluşturursunuz.
+Cihaz henüz kayıtlı değilse "Bu cihaz kayıtlı değil" ekranı çıkıyor. Orada iki şey yazıyor: cihaz kimliği (HWID) ve kayıt kodu. Kayıt kodunu kopyalayıp bize gönderin. Kaydı yaptığımızı haber verdiğimizde Tekrar denetle'ye basın. Kaydın etkinleşmesi bazen birkaç dakika sürüyor, hemen olmazsa biraz bekleyip tekrar deneyin.
+
+Sonra ilk yönetici hesabını oluşturuyorsunuz ve panel açılıyor.
 
 <div class="note" markdown="1">
-- Bilgisayar ve telefon ayrı cihazdır; her biri için ayrı kayıt kodu oluşur.
-- Kayıt durumu açılışta ve uygulama açıkken düzenli aralıklarla denetlenir. İnternet bağlantısı yokken son başarılı doğrulama 7 gün geçerlidir; hiç doğrulanmamış bir cihaz internetsiz açılmaz.
-- Lisans süresi, kullanıcı sınırı ve lisans sahibi **Ayarlar → Lisans** bölümünde görünür. Süre bitmeden önce panelde uyarı gösterilir.
+Bilgisayar ve telefon iki ayrı cihaz. İkisini de kullanacaksanız ikisinin de kayıt kodunu göndermeniz gerekiyor.
+
+Program kaydı açılışta ve açık kaldığı sürece birkaç saatte bir kontrol ediyor. İnternetiniz kesilirse son başarılı kontrolden sonra 7 gün daha çalışıyor. Hiç kontrol edilmemiş yeni bir cihaz ise internetsiz açılmıyor.
+
+Lisansınızın ne zaman biteceğini ve kaç kullanıcı ekleyebileceğinizi Ayarlar > Lisans'ta görebilirsiniz. Süre bitmeye yaklaşınca panelin üstünde uyarı çıkıyor.
 </div>
 
 ## İlk ayarlar {#ilk-ayarlar}
 
-1. **Yönetici hesabı:** kullanıcı adı ve şifre (en az 8 karakter, en az bir harf ve bir rakam).
-2. **Ayarlar → Genel:** saat dilimi, varsayılan dil ve üslup, marka sesi.
-3. **Ayarlar → Yapay zekâ → Sağlayıcı ekle:** sağlayıcıyı seçin, API anahtarını girin, **Modelleri getir** ile güncel modeli seçin ve **Test et** ile doğrulayın. Ardından metin ve analiz, kapak görseli ve konuşma dökümü görevleri için sağlayıcı seçin.
-4. **Hesaplar:** her platform için geliştirici uygulamanızın bilgilerini girin (**Uygulama tanımla**) ve hesabı bağlayın. Ayrıntılar: [Platform bağlantıları]({{ '/platformlar/' | relative_url }}).
-5. **Kullanıcılar:** ekip üyelerini ekleyin, editörlere hangi hesapları kullanacaklarını atayın.
-6. İsteğe bağlı: **Ayarlar → Genel → Editör yayınlarında onay zorunlu** ile onay akışını açın.
+Panel açıldıktan sonra şu sırayla gitmenizi öneriyoruz.
+
+1. Yönetici hesabınızı oluşturun. Şifre en az 8 karakter olmalı ve içinde en az bir harf ile bir rakam bulunmalı.
+2. Ayarlar > Genel'de saat diliminizi ve varsayılan dili kontrol edin. Marka sesi alanına markanızın nasıl konuştuğunu birkaç cümleyle yazın. Yapay zekâ metinleri buna göre kuruyor.
+3. Ayarlar > Yapay zekâ'dan bir sağlayıcı ekleyin. API anahtarınızı girin, Modelleri getir'e basıp listeden güncel bir model seçin, Test et ile çalıştığını görün. Sonra metin, kapak görseli ve konuşma dökümü için hangi sağlayıcının kullanılacağını seçin.
+4. Hesaplar'dan platformlarınızı bağlayın. Her platformun kendi adımları var, [Platform bağlantıları]({{ '/platformlar/' | relative_url }}) sayfasında tek tek anlattık.
+5. Ekibiniz varsa Kullanıcılar'dan onları ekleyin ve hangi hesapları kullanacaklarını seçin.
+
+Editörlerin gönderilerinin yayından önce sizden geçmesini istiyorsanız Ayarlar > Genel'deki "Editör yayınlarında onay zorunlu" seçeneğini açın.
 
 <div class="note" markdown="1">
-Video karelerinin incelenmesi için görsel girdi destekleyen bir model gerekir. Konuşma dökümü ve görsel üretimi her sağlayıcıda bulunmaz; bu görevler için destekleyen bir sağlayıcı seçin. Tamamen yerel çalışma için Ollama kullanabilirsiniz.
+Videoların incelenebilmesi için seçtiğiniz modelin görsel okuyabilmesi gerekiyor. Konuşma dökümü ve görsel üretimi de her sağlayıcıda yok, bu iki iş için destekleyen bir sağlayıcı seçin. Hiçbir verinin dışarı çıkmasını istemiyorsanız Ollama ile kendi bilgisayarınızda çalışan bir model kullanabilirsiniz.
 </div>
 
 ## Telefondan ve ağdaki diğer cihazlardan erişim {#telefondan-ve-agdaki-diger-cihazlardan-erisim}
 
-Windows sürümü varsayılan olarak bütün ağ arayüzlerinde dinler. Aynı ağdaki telefon ve bilgisayarlar panele `http://<bilgisayarın-IP-adresi>:5000` adresinden ulaşır. Adresi tepsi menüsündeki **Ağ adresini kopyala** ile alabilirsiniz.
+Windows sürümü aynı ağdaki diğer cihazlara da açık. Ofisteki başka bir bilgisayardan ya da telefonunuzun tarayıcısından `http://<bilgisayarın IP adresi>:5000` yazarak panele girebilirsiniz. Adresi tepsi simgesine sağ tıklayıp "Ağ adresini kopyala" ile alabilirsiniz.
 
-- Ağ içi bağlantı şifresizdir (HTTP). Panel yine kullanıcı adı ve şifre ister; ancak ortak veya güvenmediğiniz ağlarda bu şekilde kullanmayın.
-- Dışarıdan erişim ve HTTPS için uygulamanın önüne bir ters vekil veya tünel koyun (Caddy, nginx, Cloudflare Tunnel, Tailscale vb.) ve **Ayarlar → Genel → Dış erişim adresi** alanına dış adresi yazın. OAuth yönlendirme adresleri bu adresten üretilir.
-- **Ayarlar → Ağ ve veri** bölümünden vekil sunucu (HTTP, HTTPS, SOCKS4, SOCKS5) tanımlanabilir; platformlara ve yapay zekâ sağlayıcılarına giden istekler bu vekilden geçer.
+Bu bağlantı şifrelenmiyor (HTTPS değil). Panel yine kullanıcı adı ve şifre soruyor ama ortak ağlarda bu şekilde kullanmamanızı öneririz.
+
+Paneli dışarıdan, yani ofis dışından da kullanmak istiyorsanız önüne HTTPS sağlayan bir ters vekil veya tünel koymanız gerekiyor. Caddy, nginx, Cloudflare Tunnel ve Tailscale bu iş için kullanılabilir. Dış adresi Ayarlar > Genel > Dış erişim adresi alanına yazın, platformların yönlendirme adresleri bu adresten üretilecek.
+
+Şirket ağınız internete bir vekil sunucu üzerinden çıkıyorsa Ayarlar > Ağ ve veri'den HTTP, HTTPS, SOCKS4 ya da SOCKS5 vekil tanımlayabilirsiniz.
 
 ## Veriler, yedekleme ve taşıma {#veriler-yedekleme-ve-tasima}
 
-Windows'ta bütün veriler exe'nin yanındaki **`PrinceXSuite`** klasöründedir:
+Windows'ta her şey exe'nin yanındaki `PrinceXSuite` klasöründe:
 
-| Klasör / dosya | İçerik |
+| Ne | Nerede |
 |---|---|
-| `sosyalpanel.db` | Veritabanı: içerikler, yayınlar, kullanıcılar, ayarlar |
-| `media/` | Yüklenen videolar |
-| `covers/` | Kapaklar |
-| `keys/` | Şifreleme anahtarları |
-| `logs/` | Günlük dosyaları |
+| İçerikler, yayınlar, kullanıcılar, ayarlar | `sosyalpanel.db` |
+| Yüklediğiniz videolar | `media` klasörü |
+| Kapaklar | `covers` klasörü |
+| Şifreleme anahtarları | `keys` klasörü |
+| Günlükler | `logs` klasörü |
 
-- **Yedek:** uygulamayı tepsiden kapatın ve `PrinceXSuite` klasörünün tamamını kopyalayın. `keys/` klasörü mutlaka birlikte yedeklenmelidir; yoksa kayıtlı API anahtarları ve erişim belirteçleri okunamaz.
-- **Taşıma:** exe'yi `PrinceXSuite` klasörüyle birlikte yeni konuma kopyalayın. Yeni bilgisayar ayrı bir cihaz sayılır ve yeniden kayıt gerektirir.
-- **Güvenlik:** `PrinceXSuite` klasörünü kimseyle paylaşmayın ve herkese açık bir yere koymayın.
-- Veri klasörünün konumu **Ayarlar → Ağ ve veri** bölümünde görünür ve tepsi menüsünden açılabilir.
+Yedek almak için programı tepsiden kapatın ve klasörün tamamını kopyalayın. `keys` klasörünü atlamayın. O olmadan yedekteki API anahtarlarını ve hesap bağlantılarını okuyamazsınız, hepsini yeniden girmeniz gerekir.
+
+Başka bir bilgisayara geçerken exe'yi ve `PrinceXSuite` klasörünü birlikte taşıyın. Yeni bilgisayar yeni bir cihaz sayıldığı için kayıt kodunu bize tekrar göndermeniz gerekecek.
+
+Bu klasörün içinde hesaplarınıza erişim bilgileri var. Kimseyle paylaşmayın, herkese açık bir yere yüklemeyin.
 
 ## Güncelleme {#guncelleme}
 
-- **Windows:** uygulamayı tepsiden kapatın, eski `PrinceXSuite.exe` dosyasını yenisiyle değiştirin ve çalıştırın. Veri klasörü olduğu gibi kullanılır.
-- **Android:** yeni APK'yı açıp kurun; mevcut uygulamanın üzerine yüklenir, veriler ve lisans korunur.
-- Değişiklikler için [Sürüm notları]({{ '/surum-notlari/' | relative_url }}) sayfasına bakın.
+Windows'ta programı tepsiden kapatın, eski `PrinceXSuite.exe` dosyasının üzerine yenisini kopyalayın ve çalıştırın. Veri klasörünüze dokunulmaz.
+
+Android'de yeni APK'yı açıp yüklemeniz yeterli. Mevcut uygulamanın üzerine kurulur, verileriniz ve lisansınız yerinde kalır.
+
+Her sürümde neyin değiştiğini [Sürüm notları]({{ '/surum-notlari/' | relative_url }}) sayfasında yazıyoruz.

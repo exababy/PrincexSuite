@@ -1,8 +1,8 @@
-# PrinceX Suite — tanıtım sitesi
+# PrinceX Suite tanıtım sitesi
 
 Bu depo, PrinceX Suite'in GitHub Pages ile yayınlanan tanıtım sitesini içerir: **https://exababy.github.io/PrincexSuite/**
 
-PrinceX Suite; Instagram, Facebook, X, TikTok ve YouTube için yapay zekâ destekli içerik ve yayın yönetimi panelidir. Windows ve Android sürümleri vardır.
+PrinceX Suite, aynı videoyu Instagram, Facebook, X, TikTok ve YouTube'a tek seferde göndermek için yaptığımız bir program. Windows ve Android sürümü var.
 
 ## İçerik
 

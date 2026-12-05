@@ -2,47 +2,33 @@
 layout: default
 hero: true
 title: PrinceX Suite
-description: Instagram, Facebook, X, TikTok ve YouTube için yapay zekâ destekli sosyal medya yönetim paneli. İçerik üretimi, yayın planlama, analitik, Instagram yorum ve mesaj yönetimi, ekip ve onay akışı. Windows ve Android.
+description: Instagram, Facebook, X, TikTok ve YouTube'a aynı anda video gönderin. Metinleri yapay zekâ önerir, yayını en çok izlendiğiniz saate planlarsınız. Windows ve Android uygulaması.
 ---
 
 <section id="ozellikler" markdown="1">
-<div class="inner" markdown="1">
-<div class="center-head" markdown="1">
-<span class="eyebrow">Özellikler</span>
+<div class="inner story" markdown="1">
+<span class="eyebrow">Neden yaptık</span>
 
-## İçerikten yayına, yayından analize her adım tek yerde
+## Aynı videoyu beş kez yüklemekten sıkıldık
 
-PrinceX Suite; videonuzu analiz eder, her platform için ayrı metin yazar, en uygun saati önerir, yayınlar ve sonuçları ölçer. Ekibinizle birlikte, onay akışıyla çalışırsınız.
-</div>
+Bir restoranın sosyal medyasını yürüttüğünüzü düşünün. Akşam yedide ızgaranın videosu çıkacak. Instagram'a Reels olarak yüklüyorsunuz, açıklamayı yazıyorsunuz. Sonra TikTok, sonra YouTube Shorts. Facebook Sayfasını da unutmamak lazım. Her birinde karakter sınırı farklı, hashtag sayısı farklı, kapak ayrı seçiliyor. Yarım saat gidiyor ve ertesi gün aynısı.
 
-<div class="grid">
-  <div class="card"><div class="ico">✦</div><h3>Yapay zekâ ile içerik</h3><p>Video kareleri ve konuşma dökümü incelenir; SEO uyumlu başlık, açıklama, 5–20 hashtag, platforma özel metin ve kapak görseli hazırlanır.</p></div>
-  <div class="card"><div class="ico">⇪</div><h3>Beş platforma tek seferde</h3><p>Instagram, Facebook, X, TikTok ve YouTube. Reels, Shorts, hikâye ve gönderi biçimleri; anında, ileri tarihli veya akıllı zamanlamayla.</p></div>
-  <div class="card"><div class="ico">◷</div><h3>Akıllı zamanlama</h3><p>Kendi verinizden öğrenen en iyi saat tahmini. Takvim, yayın kuyruğu, tekrarlayan yayın ve otomatik tekrar deneme.</p></div>
-  <div class="card"><div class="ico">◎</div><h3>Instagram yönetimi</h3><p>Hesap ve gönderi istatistikleri, yorum ve mesaj yönetimi, fotoğraf ve kaydırmalı gönderi, hashtag araması ve rakip analizi.</p></div>
-  <div class="card"><div class="ico">▤</div><h3>Analitik</h3><p>Dört temel gösterge, gün ve saat ısı haritası, platform karşılaştırması, hashtag performansı ve en çok görüntülenen yayınlar.</p></div>
-  <div class="card"><div class="ico">⚇</div><h3>Ekip ve onay akışı</h3><p>Yönetici ve editör rolleri, kullanıcı başına hesap ataması, editör yayınları için yönetici onayı ve eksiksiz işlem geçmişi.</p></div>
-  <div class="card"><div class="ico">☁</div><h3>Google Drive</h3><p>Drive'daki videoları yeniden yüklemeden kullanın; isteğe bağlı olarak yüklenen videoların yedeğini Drive'a gönderin.</p></div>
-  <div class="card"><div class="ico">⛨</div><h3>Veriler cihazınızda</h3><p>Veritabanı, videolar, kapaklar ve erişim belirteçleri kendi bilgisayarınızda veya telefonunuzda, şifreli olarak saklanır.</p></div>
-</div>
+PrinceX Suite'i bu yarım saati geri almak için yaptık. Videoyu bir kez yüklüyorsunuz. Yapay zekâ videoyu izliyor (kareleri ve konuşmayı birlikte inceliyor) ve her platform için ayrı bir metin hazırlıyor. Beğenmediğiniz yeri değiştiriyorsunuz. Sonra hangi hesaplara gideceğini seçip ya hemen gönderiyorsunuz ya da saati programa bırakıyorsunuz.
 
-<div class="stats">
-  <div class="stat"><b>5</b><span>sosyal medya platformu</span></div>
-  <div class="stat"><b>12</b><span>menü, tek panel</span></div>
-  <div class="stat"><b>9+</b><span>yapay zekâ sağlayıcısı</span></div>
-  <div class="stat"><b>2</b><span>uygulama: Windows ve Android</span></div>
-</div>
+Program bir bulut hizmeti değil. Windows'ta tek bir dosya olarak, Android'de normal bir uygulama olarak çalışıyor. Videolarınız, hesap bağlantılarınız ve bütün kayıtlar sizin cihazınızda duruyor.
+
+Ekipçe çalışanları da düşündük. Bir editör gönderiyi hazırlayıp onaya yollayabiliyor, yönetici bakıp onaylıyor ya da bir notla geri çeviriyor. Hangi editörün hangi müşterinin hesabını göreceğine de siz karar veriyorsunuz.
 </div>
 </section>
 
 <section class="band" markdown="1">
 <div class="inner" markdown="1">
 <div class="center-head" markdown="1">
-<span class="eyebrow">Örnek içerikler</span>
+<span class="eyebrow">Örnek içerik</span>
 
-## Bir restoran hesabı için hazırlanmış örnek gönderiler
+## Ekranlarda gördüğünüz gönderiler
 
-Aşağıdaki gönderiler PrinceX Suite içinde nasıl göründüğünü göstermek için hazırlanmış örneklerdir. Ekran görüntülerinde de bu içerikler kullanılmıştır.
+Ekran görüntülerini hazırlarken bir kebapçı hesabı için bu gönderileri tasarladık. Hepsi örnek, gerçek bir paylaşım değil.
 </div>
 
 <div class="posts">
@@ -56,9 +42,9 @@ Aşağıdaki gönderiler PrinceX Suite içinde nasıl göründüğünü gösterm
 <div class="center-head" markdown="1">
 <span class="eyebrow">Menüler</span>
 
-## Uygulamadaki 12 menü
+## Programın içinde neler var?
 
-Panel masaüstünde kenar çubuğu, telefonda alt sekme çubuğu ile gezilir. Her menü açık ve koyu temada, bilgisayarda ve telefonda aynı işlevleri sunar.
+Soldaki menüde on iki bölüm var. Telefonda aynı bölümlere alttaki çubuktan ulaşılıyor. Sırayla anlatalım.
 </div>
 
 <div class="menu" id="menu-ozet" markdown="1">
@@ -67,13 +53,9 @@ Panel masaüstünde kenar çubuğu, telefonda alt sekme çubuğu ile gezilir. He
 
 ## Özet
 
-Son 30 günün performansını ve yaklaşan yayınları tek ekranda gösterir.
+Açınca ilk gördüğünüz ekran. Son 30 günde kaç görüntülenme, beğeni, yorum ve paylaşım aldığınızı, bir önceki 30 güne göre ne kadar değiştiğini gösteriyor.
 
-- **Temel göstergeler:** görüntülenme, beğeni, yorum ve paylaşım; önceki 30 güne göre değişim yüzdesiyle.
-- **Görüntülenme grafiği:** gün gün eğilim, tablo görünümüyle birlikte.
-- **Uyarılar:** onay bekleyen yayınlar, başarısız yayınlar ve duraklatılmış yayın kuyruğu.
-- **Yaklaşan en iyi saatler:** hangi platformda hangi saatte paylaşmanız gerektiği.
-- **Sıradaki yayınlar** ve bağlı hesap sayısı.
+Bir şey ters gittiyse burada fark ediyorsunuz: onay bekleyen gönderi varsa, bir yayın hata verdiyse ya da kuyruk duraklatıldıysa en üstte yazıyor. Altında sıradaki yayınlar ve önümüzdeki günlerde hangi platformda hangi saatin daha iyi olacağı var.
 </div>
 {% include ekran.html baslik="Özet" d="ozet" m="ozet" %}
 </div>
@@ -84,15 +66,11 @@ Son 30 günün performansını ve yaklaşan yayınları tek ekranda gösterir.
 
 ## Yeni içerik
 
-Videoyu yükleyin; başlığı, açıklamayı, hashtagleri ve platform metinlerini yapay zekâ hazırlasın.
+Videoyu bilgisayardan, telefondan ya da Google Drive'dan seçiyorsunuz. Elinizde on beş video varsa toplu yüklemeyle bir seferde 20 taneye kadar ekleyebilirsiniz.
 
-- **Kaynak:** bilgisayar veya telefondan yükleme, ya da Google Drive'dan seçme.
-- **Toplu yükleme:** tek seferde 20 videoya kadar; her biri ayrı içerik olarak yüklenir ve istenirse analiz edilir.
-- **Video analizi:** kareler ve konuşma dökümü incelenir; notunuz ("kampanya 15 Aralık'a kadar" gibi) metne eklenir.
-- **Dil, üslup ve hashtag sayısı** seçilir; marka sesiniz Ayarlar'dan tanımlanır.
-- **İçerik düzenleyici:** her alan tek tek yeniden oluşturulabilir; platform metinleri karakter ve hashtag sınırlarıyla denetlenir.
-- **Kapak:** videodan kare seçme, görsel yükleme veya yapay zekâ ile kapak üretme.
-- **Etiketler, hashtag grupları ve metin şablonları** tek dokunuşla eklenir.
+Videoda görünmeyen bir bilgi varsa (kampanyanın bitiş tarihi, yeni şubenin adresi gibi) not alanına yazıyorsunuz, yapay zekâ bunu metne katıyor. Dil, üslup ve kaç hashtag istediğinizi de buradan seçiyorsunuz.
+
+Düzenleme ekranında başlığı, açıklamayı ya da tek bir platformun metnini ayrı ayrı yeniden yazdırabilirsiniz. Kapak için videodan bir kare seçmek, kendi görselinizi yüklemek veya yapay zekâya kapak çizdirmek mümkün. Sık kullandığınız hashtag gruplarını ve kapanış cümlelerini şablon olarak kaydedip tek tıkla ekliyorsunuz.
 </div>
 {% include ekran.html baslik="Yeni içerik" d="yeni" m="duzenle" %}
 </div>
@@ -103,14 +81,9 @@ Videoyu yükleyin; başlığı, açıklamayı, hashtagleri ve platform metinleri
 
 ## İçerikler
 
-Taslak, planlanan ve yayınlanan bütün içerikleriniz.
+Hazırladığınız her şey burada. Taslakları, onay bekleyenleri, planlananları ve yayınlananları ayrı ayrı süzebilir, "Kampanya" ya da müşteri adı gibi kendi etiketlerinizle gruplayabilirsiniz.
 
-- **Durum filtreleri:** taslak, onay bekliyor, planlandı, yayınlandı, başarısız.
-- **Arama ve etiket filtresi:** kampanya veya müşteri etiketine göre süzme.
-- **Yayınla penceresi:** hesap ve biçim seçimi (Reels, hikâye, Shorts), anında / ileri tarihli / akıllı zamanlama.
-- **Tekrarlayan yayın:** N günde bir, en fazla 52 kez.
-- **Instagram seçenekleri:** ilk yorum, ortak paylaşım, ses adı, akışta gösterme, yorumları kapatma.
-- **Çoğaltma:** aynı video ve metinlerle yeni taslak.
+Yayınla düğmesine bastığınızda hangi hesaba hangi biçimde gideceğini seçiyorsunuz: Instagram'a Reels mi hikâye mi, YouTube'a normal video mu Shorts mu. Aynı gönderiyi haftada bir tekrar etsin istiyorsanız onu da buradan ayarlıyorsunuz. Instagram için ilk yorumu, ortak paylaşım yapılacak hesabı ve ses adını da yazabilirsiniz.
 </div>
 {% include ekran.html baslik="Yayınla" d="yayinla" m="icerikler" %}
 </div>
@@ -121,11 +94,7 @@ Taslak, planlanan ve yayınlanan bütün içerikleriniz.
 
 ## Takvim
 
-Planlanan ve yayınlanan içeriklerin aylık görünümü.
-
-- Her gün platform simgeleri ve saatleriyle listelenir.
-- Bir güne dokunarak o günün yayınlarını açar, zamanını değiştirir veya iptal edersiniz.
-- Telefonda gün noktalarıyla sade bir ay görünümü.
+Ayın tamamını görüyorsunuz. Hangi gün hangi platforma ne çıkacak, saatleriyle birlikte. Bir güne tıklayınca o günün yayınları açılıyor, saatini değiştirmek ya da iptal etmek oradan iki tık.
 </div>
 {% include ekran.html baslik="Takvim" d="takvim" m="takvim" %}
 </div>
@@ -136,13 +105,11 @@ Planlanan ve yayınlanan içeriklerin aylık görünümü.
 
 ## Yayın kuyruğu
 
-Bütün yayınların durumu: sırada, onay bekliyor, başarısız, yayınlandı.
+Sırada bekleyen, onay bekleyen, hata veren ve yayınlanmış bütün gönderiler tek listede.
 
-- **Onay akışı:** editörlerin yayınları yönetici onayına düşer; tek tek veya topluca onaylanır, notla reddedilir.
-- **Otomatik tekrar deneme:** geçici hatalarda yayın belirlediğiniz sayıda yeniden denenir.
-- **Yayın günlüğü:** her adım ve platformun döndürdüğü hata iletisi.
-- **Yayını duraklatma:** siz sürdürene kadar bütün planlı yayınlar bekletilir.
-- Zaman değiştirme, iptal, tekrar deneme ve gönderiyi platformda açma.
+Onay akışını açtıysanız editörlerin gönderileri önce buraya düşüyor. Yönetici tek tek ya da hepsini birden onaylayabiliyor; beğenmediğini "metni kısaltalım" gibi bir notla geri gönderiyor.
+
+Bir yayın hata verirse program onu birkaç kez daha deniyor. Yine olmazsa yayın günlüğünü açıp platformun ne dediğini okuyabilirsiniz. Tatile çıkarken ya da bir kriz anında bütün yayınları tek düğmeyle durdurmak da mümkün.
 </div>
 {% include ekran.html baslik="Yayın kuyruğu" d="kuyruk" m="kuyruk" %}
 </div>
@@ -153,14 +120,11 @@ Bütün yayınların durumu: sırada, onay bekliyor, başarısız, yayınlandı.
 
 ## Analitik
 
-Yayın performansı ve en iyi paylaşım zamanları.
+Son 7, 30 ya da 90 günü seçip platform platform bakabilirsiniz. Hangi platformda daha çok izlendiğiniz, hangi günün hangi saatinde etkileşimin arttığı bir ısı haritasında görünüyor.
 
-- **Dönem seçimi:** 7, 30 veya 90 gün; platforma göre filtre.
-- **Görüntülenme ve etkileşim grafikleri**, önceki döneme göre karşılaştırma.
-- **Platform karşılaştırması:** yayın sayısı, görüntülenme, beğeni, yorum ve paylaşım.
-- **Gün ve saat ısı haritası:** hangi dilimde daha çok izlendiğiniz.
-- **En iyi saat tahmini:** kendi verinizden öğrenen model; veri azken platformların genel eğilimini kullanır.
-- **Hashtag performansı:** en çok kullandığınız hashtaglerin ortalamaya göre etkisi.
+En sevdiğimiz kısım hashtag performansı. Sık kullandığınız her hashtagin geçtiği gönderilerin ortalamasını genel ortalamanızla karşılaştırıyor. Hangisinin gerçekten işe yaradığını kendi rakamlarınızla görüyorsunuz.
+
+Program paylaşım saati önerilerini de buradan öğreniyor. Veriniz azken platformların genel eğilimine dayanıyor, gönderi sayısı arttıkça kendi sonuçlarınız ağır basıyor.
 </div>
 {% include ekran.html baslik="Analitik" d="analitik" m="analitik" %}
 </div>
@@ -171,12 +135,7 @@ Yayın performansı ve en iyi paylaşım zamanları.
 
 ## Asistan
 
-Hesaplarınızın güncel verilerine dayanan yapay zekâ asistanı.
-
-- İçerik fikirleri, haftalık plan ve kampanya önerileri.
-- En iyi paylaşım saati, hashtag ve başlık önerileri.
-- Metin yazımı ve yeniden yazım; yanıtlar tek dokunuşla kopyalanır.
-- Seçtiğiniz yapay zekâ sağlayıcısıyla çalışır.
+Hesaplarınızın verilerini bilen bir sohbet penceresi. "Bu hafta ne paylaşayım?" diye sorduğunuzda genel tavsiye vermek yerine sizin en çok izlenen gönderilerinize bakarak öneri getiriyor. Paylaşım saati sormak, bir açıklamayı yeniden yazdırmak ya da kampanya fikri istemek için de kullanılıyor.
 </div>
 {% include ekran.html baslik="Asistan" d="asistan" m="asistan" %}
 </div>
@@ -187,15 +146,11 @@ Hesaplarınızın güncel verilerine dayanan yapay zekâ asistanı.
 
 ## Instagram
 
-Instagram uygulamasındaki işlemlerin resmî API'nin izin verdiği bölümü.
+Instagram'ı en çok kullanılan platform olduğu için ayrı bir bölüme aldık. Uygulamada yapıp API'nin izin verdiği ne varsa buraya taşımaya çalıştık.
 
-- **Genel bakış:** takipçi ve gönderi sayısı, 24 saatlik paylaşım kotası, erişim, görüntülenme, etkileşim, kaydetme ve paylaşım; günlük erişim grafiği.
-- **Takipçi dağılımı:** ülke, şehir, yaş ve cinsiyet.
-- **Gönderiler ve hikâyeler:** her gönderinin istatistikleri, izlenme süresi dahil.
-- **Yorumlar:** okuma, yanıtlama, gizleme, silme, yoruma özel mesajla yanıt, yorumları açıp kapatma.
-- **Mesajlar:** konuşmaları okuma ve yanıtlama, sohbet başlatıcı sorular.
-- **Keşfet:** hashtag araması (popüler / en yeni) ve rakip analizi (başka bir işletme hesabının ortalamaları).
-- **Fotoğraf paylaş:** tek fotoğraf, 2–10 fotoğraflı kaydırmalı gönderi veya hikâye fotoğrafı.
+Profil özetinde takipçi sayısı, son 28 günün erişimi ve etkileşimi, takipçilerin hangi şehirden ve hangi yaş grubundan olduğu var. Her gönderinin altında kaç kişiye ulaştığı ve Reels'in ortalama kaç saniye izlendiği görünüyor.
+
+Yorumlara buradan cevap verebilir, reklam yorumlarını gizleyebilir, birine özelden yazabilirsiniz. Mesaj kutusu da burada; rezervasyon soran müşteriye panelden dönüyorsunuz. Bir hashtagde en çok neyin paylaşıldığına ya da rakip bir işletme hesabının ortalama kaç beğeni aldığına da bakabilirsiniz. Fotoğraf ve kaydırmalı gönderi (10 fotoğrafa kadar) paylaşmak için ayrı bir düğme var.
 </div>
 {% include ekran.html baslik="Instagram" d="instagram" m="ig-yorumlar" %}
 </div>
@@ -206,13 +161,9 @@ Instagram uygulamasındaki işlemlerin resmî API'nin izin verdiği bölümü.
 
 ## Hesaplar
 
-Sosyal medya hesapları ve Google Drive bağlantısı.
+Platformları burada bağlıyorsunuz. Her platform için kendi geliştirici uygulamanızı tanımlıyorsunuz; bağlantı sizin uygulamanız üzerinden kuruluyor, arada başka bir sunucu yok. Meta tarafında tek girişle bütün Facebook Sayfalarınız ve onlara bağlı Instagram hesapları birlikte geliyor.
 
-- **Platformlar:** Instagram, Facebook, X, TikTok, YouTube; her biri kendi geliştirici uygulamanızla bağlanır.
-- **Tek girişle çoklu hesap:** Meta ile bütün Sayfalarınız ve bağlı Instagram hesapları birlikte eklenir.
-- **İzin denetimi:** bağlanırken istenecek izinler gösterilir; verilmeyen izinler bağlantıdan sonra adıyla listelenir.
-- **Toplu yönetim:** birden çok hesabı kullanıcılara atama, etkinleştirme, devre dışı bırakma, kaldırma.
-- **Google Drive:** video içe aktarma ve yedekleme.
+Bağlanırken hangi izinlerin isteneceğini önceden görüyorsunuz. Facebook bir izni vermezse bağlantıdan sonra hangisinin eksik kaldığı adıyla yazıyor. Çok sayıda müşteri hesabınız varsa hepsini seçip tek seferde bir editöre atayabilirsiniz.
 </div>
 {% include ekran.html baslik="Hesaplar" d="hesaplar" m="hesaplar" %}
 </div>
@@ -223,13 +174,11 @@ Sosyal medya hesapları ve Google Drive bağlantısı.
 
 ## Ayarlar
 
-Panelin çalışma biçimi.
+Saat dilimi, varsayılan dil ve marka sesiniz gibi genel ayarlar burada. Marka sesine "samimi, kısa cümleler, emoji az" gibi bir tarif yazarsanız yapay zekâ metinleri ona göre kuruyor.
 
-- **Genel:** saat dilimi, varsayılan dil ve üslup, marka sesi, yeniden deneme sayısı, istatistik güncelleme sıklığı, TikTok ve YouTube gizlilik varsayılanları, editör yayınlarında onay zorunluluğu.
-- **Yapay zekâ:** sağlayıcı ekleme, model listesini çekme, bağlantı testi; metin, kapak görseli ve konuşma dökümü için ayrı sağlayıcı seçimi.
-- **Şablonlar:** hashtag grupları ve metin şablonları.
-- **Ağ ve veri:** vekil sunucu (HTTP, HTTPS, SOCKS), veri klasörü konumu.
-- **Lisans:** lisans bilgileri ve süresi.
+Yapay zekâ sekmesinde sağlayıcıları ekliyorsunuz. OpenAI, Anthropic, Gemini ve birkaç tane daha hazır geliyor; Ollama ile hiç internete çıkmadan kendi bilgisayarınızda da çalıştırabilirsiniz. Metin, kapak görseli ve konuşma dökümü için ayrı sağlayıcı seçmek mümkün, böylece her işi en uygun fiyatlı modele verebilirsiniz.
+
+Şablonlar, vekil sunucu ve lisans bilgileri de bu menüde.
 </div>
 {% include ekran.html baslik="Ayarlar" d="ayarlar" m="ayarlar" %}
 </div>
@@ -240,12 +189,9 @@ Panelin çalışma biçimi.
 
 ## Kullanıcılar
 
-Ekibinizi ve yetkileri yönetin.
+İki rol var. Yönetici her şeyi görür ve değiştirir. Editör içerik hazırlar, yayın planlar, ayarlara dokunamaz.
 
-- **Roller:** yönetici bütün ayarlara ve hesaplara erişir; editör içerik hazırlar ve yayın planlar.
-- **Hesap bazında erişim:** bir editöre yalnızca belirli müşterilerin hesaplarını atayın; diğerlerini görmez.
-- Kullanıcıyı devre dışı bırakma, şifre sıfırlama, son giriş zamanı.
-- Kullanıcı sayısı lisansınızdaki sınıra göre belirlenir.
+Ajanslar için önemli bir ayrıntı: bir editöre sadece kendi müşterilerinin hesaplarını verebilirsiniz. O zaman diğer müşterilerin gönderilerini, takvimini ve istatistiklerini hiç görmez.
 </div>
 {% include ekran.html baslik="Kullanıcılar" d="kullanicilar" m="kullanicilar" %}
 </div>
@@ -256,11 +202,7 @@ Ekibinizi ve yetkileri yönetin.
 
 ## İşlem geçmişi
 
-Panelde kim, ne zaman, ne yaptı.
-
-- Giriş, içerik oluşturma, yapay zekâ kullanımı, yayın planlama, onay ve reddetme, hesap ve ayar değişiklikleri.
-- İşlem, kullanıcı veya ayrıntıya göre arama.
-- Her kayıtta zaman, kullanıcı, ayrıntı ve IP adresi.
+Kim ne zaman giriş yaptı, hangi gönderiyi kim onayladı, ayarları kim değiştirdi. Her kayıtta saat, kişi ve IP adresi var, arayarak bulabiliyorsunuz. Bir şey ters gittiğinde "bunu kim yaptı" sorusunun cevabı burada.
 </div>
 {% include ekran.html baslik="İşlem geçmişi" d="aktivite" m="aktivite" %}
 </div>
@@ -272,119 +214,81 @@ Panelde kim, ne zaman, ne yaptı.
 <div class="center-head" markdown="1">
 <span class="eyebrow">Platformlar</span>
 
-## Desteklenen biçimler
+## Hangi platforma ne gönderilebiliyor?
 
-Her platformda o platformun resmî API'si kullanılır.
+Her platformun kendi resmî API'sini kullanıyoruz. Neyin mümkün olduğunu da o API belirliyor.
 </div>
 
 <div class="table-wrap" markdown="1">
 
-| Platform | Gönderi | Hikâye | Diğer |
+| Platform | Gönderi | Hikâye | Not |
 |---|---|---|---|
-| Instagram | Reels, fotoğraf, kaydırmalı gönderi | Video ve fotoğraf | Yorum, mesaj, istatistik, hashtag araması, rakip analizi |
-| Facebook | Sayfa Reels ve video | Var | Sayfa istatistikleri |
-| X | Video gönderi | — | Gönderi istatistikleri |
-| TikTok | Video | — | Gizlilik seçimi |
-| YouTube | Video | — | **Shorts**, gizlilik seçimi, YouTube Analytics |
+| Instagram | Reels, fotoğraf, kaydırmalı gönderi | Video ve fotoğraf | İşletme veya içerik üretici hesabı ve bağlı bir Facebook Sayfası gerekiyor |
+| Facebook | Sayfada Reels ve video | Var | Kişisel profile API ile paylaşım yapılamıyor, yalnızca Sayfalar |
+| X | Video | Yok | X API kullandıkça ücretlendiriliyor |
+| TikTok | Video | Yok | TikTok uygulamanızı onaylayana kadar paylaşımlar gizli çıkıyor |
+| YouTube | Video ve Shorts | Yok | Shorts için video dikey veya kare, en fazla 3 dakika olmalı |
 
 </div>
 
-- Instagram için işletme veya içerik üretici hesabı ve bağlı bir Facebook Sayfası gerekir.
-- Facebook'ta yalnızca Sayfalara paylaşım yapılır; kişisel profillere API ile paylaşım yapılamaz.
-- Hikâyeler en fazla 60 saniye; Shorts dikey veya kare, en fazla 3 dakika.
-- Ayrıntılı kurulum için [Platform bağlantıları]({{ '/platformlar/' | relative_url }}) sayfasına bakın.
+Hikâyeler en fazla 60 saniye olabiliyor. Bağlantı adımları ve gereken izinler [Platform bağlantıları]({{ '/platformlar/' | relative_url }}) sayfasında.
 </div>
 </section>
 
-<section id="yapay-zeka" markdown="1">
+<section id="guvenlik" markdown="1">
 <div class="inner" markdown="1">
-<div class="center-head" markdown="1">
-<span class="eyebrow">Yapay zekâ</span>
+<div class="two" markdown="1">
+<div markdown="1">
+### Verileriniz nerede duruyor?
 
-## Dilediğiniz sağlayıcıyla çalışır
+Windows'ta programın yanında `PrinceXSuite` adında bir klasör oluşuyor. Veritabanı, videolar, kapaklar ve günlükler orada. Android'de aynı şeyler uygulamanın kendi alanında tutuluyor. API anahtarlarınız ve hesap bağlantılarınız şifreli saklanıyor.
 
-Her görev için ayrı sağlayıcı ve model seçebilirsiniz: metin ve video analizi, kapak görseli, konuşma dökümü.
+Yedek almak için programı kapatıp o klasörü kopyalamanız yeterli. Başka bir bilgisayara geçerken de aynı klasörü taşıyorsunuz.
 </div>
+<div markdown="1">
+### Program nereye bağlanıyor?
 
-<div class="grid">
-  <div class="card"><h3>Desteklenen sağlayıcılar</h3><p>OpenAI, Anthropic, Google Gemini, xAI, DeepSeek, Mistral, Groq, OpenRouter, Ollama (yerel) ve OpenAI uyumlu her uç nokta.</p></div>
-  <div class="card"><h3>Video analizi</h3><p>Videodan kareler alınır, konuşma dökümü çıkarılır; model ikisini birlikte değerlendirerek içeriği anlar.</p></div>
-  <div class="card"><h3>Platforma özel metin</h3><p>Her platformun karakter ve hashtag sınırına, üslubuna ve yüzeyine uygun ayrı metin.</p></div>
-  <div class="card"><h3>Tamamen yerel seçenek</h3><p>Ollama ile yapay zekâ işlemleri internete çıkmadan kendi bilgisayarınızda yapılabilir.</p></div>
+Yalnızca sizin bağladığınız yerlere: sosyal medya platformları, seçtiğiniz yapay zekâ sağlayıcısı, Google Drive (bağladıysanız) ve lisans doğrulaması. Arada bizim sunucumuz yok, verileriniz bize gelmiyor.
+
+Yapay zekâ işlemlerinin de dışarı çıkmasını istemiyorsanız Ollama ile yerel bir model kullanabilirsiniz.
 </div>
-</div>
-</section>
-
-<section class="band" id="guvenlik" markdown="1">
-<div class="inner" markdown="1">
-<div class="center-head" markdown="1">
-<span class="eyebrow">Güvenlik ve gizlilik</span>
-
-## Verileriniz sizde kalır
-
-PrinceX Suite bir bulut hizmeti değildir; kendi cihazınızda çalışır.
-</div>
-
-<div class="grid">
-  <div class="card"><h3>Yerel depolama</h3><p>Windows'ta bütün veriler uygulamanın yanındaki <code>PrinceXSuite</code> klasöründe, Android'de uygulamanın özel alanında durur.</p></div>
-  <div class="card"><h3>Şifreli anahtarlar</h3><p>API anahtarları ve erişim belirteçleri veritabanında şifrelenerek saklanır.</p></div>
-  <div class="card"><h3>Sınırlı ağ trafiği</h3><p>Uygulama yalnızca bağladığınız servislere, seçtiğiniz yapay zekâ sağlayıcısına ve lisans doğrulamasına bağlanır.</p></div>
-  <div class="card"><h3>Kolay yedekleme</h3><p>Uygulamayı kapatıp <code>PrinceXSuite</code> klasörünü kopyalamanız yeterlidir; başka bir bilgisayara da aynı şekilde taşınır.</p></div>
 </div>
 </div>
 </section>
 
-<section id="lisans" markdown="1">
-<div class="inner" markdown="1">
-<div class="center-head" markdown="1">
+<section class="band" id="lisans" markdown="1">
+<div class="inner story" markdown="1">
 <span class="eyebrow">Lisans</span>
 
-## Cihaza bağlı lisans
+## Lisans nasıl işliyor?
 
-Her kurulum geçerli bir lisans anahtarı ve kayıtlı bir cihaz gerektirir.
-</div>
+Programı ilk açtığınızda size verdiğimiz lisans anahtarını giriyorsunuz. Ardından ekranda cihazınıza ait bir kayıt kodu çıkıyor. O kodu bize gönderiyorsunuz, biz cihazı kaydediyoruz, siz "Tekrar denetle"ye basıp devam ediyorsunuz. Genelde birkaç dakika sürüyor.
 
-<div class="grid">
-  <div class="card"><h3>1. Lisans anahtarı</h3><p>İlk açılışta size verilen lisans anahtarını girersiniz. Anahtar dijital olarak imzalıdır ve cihazda doğrulanır.</p></div>
-  <div class="card"><h3>2. Cihaz kaydı</h3><p>Ekranda cihazınızın kimliği (HWID) ve kayıt kodu görünür. Kayıt kodunu satıcınıza iletirsiniz.</p></div>
-  <div class="card"><h3>3. Kullanım</h3><p>Kayıt tamamlanınca "Tekrar denetle" ile panel açılır. Kayıt durumu düzenli olarak denetlenir; internet yokken son doğrulama 7 gün geçerlidir.</p></div>
-</div>
+Bilgisayar ve telefon ayrı cihaz sayılıyor, ikisini de kullanacaksanız iki kayıt kodu gönderiyorsunuz. Lisans süresi ve kaç kullanıcı ekleyebileceğiniz Ayarlar'ın Lisans sekmesinde yazıyor. İnternet bir süre kesilirse program son başarılı doğrulamayla 7 gün daha açılıyor.
 
-<p style="text-align:center;margin-top:24px;color:var(--text-2)">Bilgisayar ve telefon ayrı cihaz sayılır; her biri için ayrı kayıt yapılır. Lisans süresi ve kullanıcı sınırı Ayarlar → Lisans bölümünde görünür.</p>
+{% include iletisim.html sinif="btn btn-primary" %}
 </div>
 </section>
 
-<section class="band" id="surumler" markdown="1">
+<section id="surumler" markdown="1">
 <div class="inner" markdown="1">
-<div class="center-head" markdown="1">
-<span class="eyebrow">Sürümler</span>
+<div class="two" markdown="1">
+<div markdown="1">
+### Windows
 
-## Windows ve Android
+Tek bir `PrinceXSuite.exe` dosyası, kurulum yok. Çalıştırınca saatin yanına bir simge yerleşiyor ve panel açılıyor. Pencereyi kapatsanız da arka planda çalışmaya devam ediyor, planlanan yayınlar kaçmıyor. Aynı ağdaki telefon veya diğer bilgisayarlar da panele tarayıcıdan girebiliyor.
 
-İki uygulama da aynı paneli sunar ve birbirinden bağımsız çalışır.
+Windows 10 ya da 11 (64 bit) gerekiyor. Video işlemleri için ffmpeg'i programın yanına koymanız lazım.
+</div>
+<div markdown="1">
+### Android
+
+Telefonda tek başına çalışan bir uygulama, bilgisayara bağlanmıyor. Planlanan yayınlar çıkabilsin diye bildirim çubuğunda küçük bir bildirimle arka planda açık kalıyor.
+
+Android 8.0 ve üstü gerekiyor. Telefon uzun süre kilitli kalırsa Android arka plan işlerini birkaç dakika geciktirebiliyor, pil ayarından kısıtlamayı kaldırmanızı öneriyoruz.
+</div>
 </div>
 
-<div class="grid">
-  <div class="card"><h3>Windows</h3><p>Tek dosyalık <code>PrinceXSuite.exe</code>; kurulum gerektirmez. Sistem tepsisinde çalışır, pencere kapatılınca planlı yayınlar arka planda sürer. Aynı ağdaki telefon ve bilgisayarlar panele tarayıcıdan da ulaşabilir.</p></div>
-  <div class="card"><h3>Android</h3><p>Kendi başına çalışan uygulama; bilgisayara bağlanmaz. Panel sunucusu telefonun içinde çalışır, planlı yayınlar için kalıcı bir bildirimle arka planda açık kalır.</p></div>
-  <div class="card"><h3>Gereksinimler</h3><p>Windows 10 veya 11 (64 bit). Android 8.0 ve üzeri, arm64 veya x86_64. Windows'ta video işlemleri için ffmpeg ve ffprobe.</p></div>
-</div>
-
-<p style="text-align:center;margin-top:24px"><a href="{{ '/kurulum/' | relative_url }}">Kurulum adımlarını inceleyin →</a></p>
-</div>
-</section>
-
-<section class="cta" markdown="1">
-<div class="inner" markdown="1">
-
-## İçerik üretin. Gerisini panel yönetsin.
-
-<p class="lead">Beş platform, on iki menü, tek panel. Windows ve Android.</p>
-
-<div class="hero-cta">
-  {% include iletisim.html sinif="btn btn-primary" %}
-  <a class="btn" href="{{ '/kurulum/' | relative_url }}">Kurulum</a>
-  <a class="btn" href="{{ '/sss/' | relative_url }}">Sık sorulan sorular</a>
-</div>
+<p class="small" style="text-align:center;margin-top:32px">Kurulum adımları için <a href="{{ '/kurulum/' | relative_url }}">Kurulum</a> sayfasına, takıldığınız bir şey varsa <a href="{{ '/sss/' | relative_url }}">sık sorulanlara</a> bakabilirsiniz.</p>
 </div>
 </section>
