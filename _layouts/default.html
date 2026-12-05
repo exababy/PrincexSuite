@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0f">
+  {% seo %}
+  <link rel="preconnect" href="https://rsms.me/">
+  <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/img/simge.svg' | relative_url }}" type="image/svg+xml">
+</head>
+<body class="{% if page.hero %}home{% else %}doc{% endif %}">
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="{{ '/' | relative_url }}">{% include marka.html %}<span>PrinceX Suite</span></a>
+      <input id="menu-ac" type="checkbox" hidden>
+      <label for="menu-ac" class="menu-btn" aria-label="Menüyü aç"><i></i><i></i></label>
+      <nav class="nav">
+        {% for item in site.nav %}<a href="{{ item.url | relative_url }}">{{ item.baslik }}</a>{% endfor %}
+        {% include iletisim.html sinif="btn btn-primary btn-sm" %}
+      </nav>
+    </div>
+  </header>
+
+  {% if page.hero %}
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <span class="eyebrow" style="text-transform:none">WINDOWS · ANDROID · SÜRÜM {{ site.surum }}</span>
+        <h1>Sosyal medyanızı<br>tek panelden yönetin.</h1>
+        <p class="lead">Instagram, Facebook, X, TikTok ve YouTube için içerik üretimi, yayın planlama, analitik ve ekip yönetimi. Video yükleyin; başlık, açıklama ve hashtagleri yapay zekâ hazırlasın, beş platforma tek seferde yayınlayın.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#menuler">Menüleri inceleyin</a>
+          <a class="btn" href="{{ '/kurulum/' | relative_url }}">Kurulum</a>
+        </div>
+        <ul class="hero-points">
+          <li>Beş platform, tek panel</li>
+          <li>Tüm yapay zekâ sağlayıcıları</li>
+          <li>Veriler kendi cihazınızda</li>
+        </ul>
+      </div>
+      <div class="hero-video">
+        <div class="phone">
+          <video src="{{ '/assets/video/princexsuite-tanitim.mp4' | relative_url }}" poster="{{ '/assets/video/poster.jpg' | relative_url }}" autoplay muted loop playsinline controls preload="metadata"></video>
+        </div>
+        <span class="hero-note">60 saniyelik tanıtım · 12 menü</span>
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <main class="{% if page.hero %}home-main{% else %}wrap doc-main{% endif %}">
+    {% unless page.hero %}
+    <div class="doc-head">
+      <span class="eyebrow">{{ page.ust | default: 'Belgeler' }}</span>
+      <h1>{{ page.title }}</h1>
+      {% if page.ozet %}<p class="lead">{{ page.ozet }}</p>{% endif %}
+    </div>
+    {% endunless %}
+    {{ content }}
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div>
+        <a class="brand" href="{{ '/' | relative_url }}">{% include marka.html %}<span>PrinceX Suite</span></a>
+        <p>Sosyal medya yönetim paneli. Windows ve Android.</p>
+      </div>
+      <nav>
+        {% for item in site.nav %}<a href="{{ item.url | relative_url }}">{{ item.baslik }}</a>{% endfor %}
+      </nav>
+    </div>
+    <div class="wrap foot-note">
+      <p>Instagram, Facebook, X, TikTok, YouTube ve Google Drive ilgili şirketlerin ticari markalarıdır. PrinceX Suite bu şirketlerle bağlantılı değildir; resmî API'lerini kullanır. Ekran görüntülerinde örnek veriler kullanılmıştır.</p>
+    </div>
+  </footer>
+</body>
+</html>

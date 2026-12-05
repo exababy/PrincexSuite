@@ -1,0 +1,11 @@
+<div class="shots">
+  <figure class="desktop">
+    <div class="bar"><i></i><i></i><i></i><span>{{ include.baslik }}</span></div>
+    <img src="{{ '/assets/img/menu/' | append: include.d | append: '-masaustu.jpg' | relative_url }}" alt="{{ include.baslik }} ekranı, masaüstü" loading="lazy">
+  </figure>
+  {% if include.m %}
+  <figure class="mobile">
+    <img src="{{ '/assets/img/menu/' | append: include.m | append: '-mobil.jpg' | relative_url }}" alt="{{ include.baslik }} ekranı, telefon" loading="lazy">
+  </figure>
+  {% endif %}
+</div>

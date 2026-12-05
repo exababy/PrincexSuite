@@ -1,0 +1,33 @@
+title: PrinceX Suite
+tagline: Sosyal medya yönetim paneli
+description: >-
+  Instagram, Facebook, X, TikTok ve YouTube için yapay zekâ destekli içerik ve yayın yönetimi.
+  Video yükleyin, metinleri yapay zekâ yazsın, beş platformda tek seferde yayınlayın veya en iyi saate planlayın.
+  Windows ve Android; bütün veriler kendi cihazınızda.
+lang: tr_TR
+image: /assets/img/paylasim.jpg
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  hard_wrap: false
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Lisans ve satın alma bağlantısı. Boş bırakılırsa sitede genel bir iletişim notu gösterilir.
+iletisim_url: ""
+iletisim_metin: "Lisans talebi"
+
+surum: "1.1.2"
+
+nav:
+  - { baslik: "Özellikler", url: "/#ozellikler" }
+  - { baslik: "Menüler", url: "/#menuler" }
+  - { baslik: "Kurulum", url: "/kurulum/" }
+  - { baslik: "Platformlar", url: "/platformlar/" }
+  - { baslik: "SSS", url: "/sss/" }
+  - { baslik: "Sürüm notları", url: "/surum-notlari/" }
+
+exclude:
+  - README.md
